@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+</head>
+<body>
+    <h1>Welcome</h1>
+    {% if is_logged_in %}
+    <p>Welcome Back,</p>
+    {% else %}
+    <p> Please Login </p>
+    {% endif %}
+
+    <hr>
+    <h1>Marks</h1>
+    
+    {% if marks>=90 %}
+        <h2>Grade A</h2>
+    {% elif marks>=80 %}
+        <h2>Grade B </h2>
+    {% else %}
+        <h2>Grade C</h2>
+    {% endif %}
+    <hr>
+    <h1>Loop - Courses</h1>
+    <ul>
+    {% for course in courses %}
+        <li>{{loop.index}} | {{loop.index0}} | {{course}}</li>
+    {% endfor %}
+    </ul>
+    <hr/>
+    <h1>Json - Students</h1>
+    {% for key,value in students.items() %}
+        <p>{{key}} : {{value}}</p>
+    {% endfor %}
+
+</body>
+</html>

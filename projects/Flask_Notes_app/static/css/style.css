@@ -1,0 +1,51 @@
+
+body {
+    background-color: #f5f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.form-control {
+    padding: 11px;
+    border-radius: 7px;
+}
+
+.btn {
+    border-radius: 7px;
+    padding: 9px 16px;
+}
+
+.navbar-brand {
+    letter-spacing: 0.3px;
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+
+.note-card {
+    border-radius: 12px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.note-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.note-content {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    min-height: 70px;
+    max-height: 180px;
+    overflow: hidden;
+}
+
+.card-footer {
+    padding: 12px 16px 16px;
+}
